@@ -38,9 +38,9 @@ dev = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/nickredsweater/moneta-logging"
-Repository = "https://github.com/nickredsweater/moneta-logging"
-Issues = "https://github.com/nickredsweater/moneta-logging/issues"
+Homepage = "https://github.com/adtimokhin/moneta-logging"
+Repository = "https://github.com/adtimokhin/moneta-logging"
+Issues = "https://github.com/adtimokhin/moneta-logging/issues"
 
 [tool.setuptools.packages.find]
 where = ["."]
